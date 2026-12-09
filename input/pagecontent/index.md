@@ -82,5 +82,4 @@ The StructureMappings in the pipeline are:
 - **ehmiSBDH Envelope**
   - Transformation of an ehmiSBDH Envelope with a patient to an EHMI Delivery Status structure, edsPatientDeliveryStatus
   - Transformation of an ehmiSBDH Envelope without a patient to an EHMI Delivery Status structure, edsBasicDeliveryStatus
-  - Transformation of a MedcomMessagingMessage and an ehmiSBDH Envelope to a MedCom DocumentReference
-
+  - Transformation of a MedcomMessagingMessage and an ehmiSBDH Envelope to a MedCom DocumentReference.
